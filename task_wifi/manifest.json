@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Internet Toggle Switch",
+  "version": "1.0",
+  "description": "Toggles Chrome's internet access on and off.",
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
